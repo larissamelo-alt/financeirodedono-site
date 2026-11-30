@@ -9,7 +9,7 @@ const resultados = [
 ];
 
 const credenciais = [
-  "Ex-CFO e COO",
+  "CFO e ex-COO",
   "Gestão de R$ 1,5 bi/ano",
   "Professor universitário de finanças",
   "MBA em Gestão Financeira",
